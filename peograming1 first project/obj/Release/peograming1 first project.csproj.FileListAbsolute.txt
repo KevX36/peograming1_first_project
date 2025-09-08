@@ -1,0 +1,7 @@
+C:\Kevin's unity projects\peograming1 first project\peograming1 first project\bin\Release\peograming1 first project.exe.config
+C:\Kevin's unity projects\peograming1 first project\peograming1 first project\bin\Release\peograming1 first project.exe
+C:\Kevin's unity projects\peograming1 first project\peograming1 first project\bin\Release\peograming1 first project.pdb
+C:\Kevin's unity projects\peograming1 first project\peograming1 first project\obj\Release\peograming1 first project.csproj.AssemblyReference.cache
+C:\Kevin's unity projects\peograming1 first project\peograming1 first project\obj\Release\peograming1 first project.csproj.CoreCompileInputs.cache
+C:\Kevin's unity projects\peograming1 first project\peograming1 first project\obj\Release\peograming1 first project.exe
+C:\Kevin's unity projects\peograming1 first project\peograming1 first project\obj\Release\peograming1 first project.pdb
